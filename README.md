@@ -1,0 +1,1 @@
+"el pograma muestra como se puede sacar el indice de masa corporal (IMC) mediante un codigo de consola"
