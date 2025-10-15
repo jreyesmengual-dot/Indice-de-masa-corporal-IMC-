@@ -17,7 +17,7 @@
                 Spacing="8">
 
                 <Label
-                    Text="peso en kilogramos:"
+                    Text="Monto Inicial"
                     FontSize="Small"/>
 
                 <Entry
